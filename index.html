@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pop-Tarts Bowl 2026 antics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one reading column; a clock-ordered timeline of link cards, each tagged by media type. */
+:root{
+  --bg:#f3eee4; --surface:#fffdf8; --ink:#231b2e; --muted:#6a6173;
+  --line:#e2d8c6; --frost:#d81b72; --box:#1f4fbf; --crust:#b9782a;
+  --video:#d81b72; --photo:#1f4fbf; --read:#6a6173;
+  --display:"Bowlby One","Arial Black",Impact,sans-serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#17121f; --surface:#211a2c; --ink:#f4eee6; --muted:#ada3b8;
+    --line:#382f47; --frost:#ff6fb0; --box:#7ea6ff; --crust:#e0a55a;
+    --video:#ff6fb0; --photo:#7ea6ff; --read:#ada3b8;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#17121f; --surface:#211a2c; --ink:#f4eee6; --muted:#ada3b8;
+  --line:#382f47; --frost:#ff6fb0; --box:#7ea6ff; --crust:#e0a55a;
+  --video:#ff6fb0; --photo:#7ea6ff; --read:#ada3b8;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:32px 20px 72px;display:flex;flex-direction:column;gap:40px}
+a{color:var(--box)}
+a:focus-visible{outline:3px solid var(--frost);outline-offset:2px;border-radius:4px}
+h1,h2{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0;line-height:1.08}
+h1{font-size:clamp(2.1rem,7vw,3.4rem);letter-spacing:.01em}
+h2{font-size:1.5rem}
+p{margin:0}
+.sprinkles{height:14px;border-radius:7px;background:
+  radial-gradient(circle at 6px 7px,var(--frost) 3px,transparent 3.5px) 0 0/46px 14px,
+  radial-gradient(circle at 20px 5px,var(--box) 3px,transparent 3.5px) 0 0/46px 14px,
+  radial-gradient(circle at 34px 9px,var(--crust) 3px,transparent 3.5px) 0 0/46px 14px}
+header{display:flex;flex-direction:column;gap:14px}
+.kicker{font-weight:700;color:var(--frost);letter-spacing:.06em;text-transform:uppercase;font-size:.82rem}
+.lede{font-size:1.1rem;max-width:62ch}
+.score{background:var(--surface);border:2px solid var(--ink);border-radius:14px;padding:16px 18px;display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+.score .nums{font-family:var(--display);font-size:1.5rem;font-variant-numeric:tabular-nums}
+.score .state{font-weight:700;background:var(--frost);color:var(--surface);padding:2px 10px;border-radius:999px;font-size:.85rem}
+.score .note{flex-basis:100%;color:var(--muted);font-size:.95rem}
+section{display:flex;flex-direction:column;gap:16px}
+.sub{color:var(--muted);max-width:62ch}
+.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.item{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--read);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.item.video{border-left-color:var(--video)}
+.item.photo{border-left-color:var(--photo)}
+.meta{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.82rem;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+.tag{text-transform:uppercase;letter-spacing:.05em}
+.video .tag{color:var(--video)} .photo .tag{color:var(--photo)}
+.item h3{margin:0;font-size:1.08rem;font-weight:700;line-height:1.3}
+.item p{max-width:64ch}
+.item a.go{font-weight:700;align-self:flex-start;overflow-wrap:anywhere}
+.roster{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.roster li{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:.92rem;font-weight:600}
+.roster li.ss{border-color:var(--frost)}
+footer{color:var(--muted);font-size:.9rem;display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line);padding-top:20px}
+
+.embed{margin-top:6px;max-width:550px}
+.embed iframe.yt{width:100%;aspect-ratio:16/9;border:0;border-radius:10px}
+.embed .twitter-tweet,.embed .instagram-media{margin:0 !important}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="sprinkles" aria-hidden="true"></div>
+  <p class="kicker">Camping World Stadium, Orlando · December 29, 2026</p>
+  <h1>Pop-Tarts Bowl 2026: every antic so far</h1>
+  <p class="lede">Six edible mascots, one giant toaster, and a new rule this year: the mascots eat each other. Here is everything worth watching, in order, with each original video and photo embedded below.</p>
+  <div class="score">
+    <span class="state">Halftime</span>
+    <span class="nums">Oklahoma State 24 · Clemson 10</span>
+    <p class="note">Last checked at halftime, about 7:20 PM ET. The postgame toaster ceremony had not happened yet, so the ending is not on this page.</p>
+  </div>
+</header>
+
+<section>
+  <h2>Game night, in order</h2>
+  <p class="sub">Times are Eastern, taken from each post. Each post plays here; the link under it opens the original on X.</p>
+  <ul class="list">
+    <li class="item photo">
+      <div class="meta"><span class="tag">Photo</span><span>Pregame</span><span>Front Office Sports</span></div>
+      <h3>A close look at the Snackrifice toaster</h3>
+      <p>The giant toaster that the losing pastry gets lowered into, seen up close before kickoff.</p>
+      <a class="go" href="https://x.com/FOS/status/2138041181091311766">See the toaster on X</a>
+    </li>
+    <li class="item video">
+      <div class="meta"><span class="tag">Video · 2:14</span><span>5:48 PM</span><span>@PopTartsBowl</span></div>
+      <h3>The mascots arrive, and they came hungry</h3>
+      <p>The full entrance: the toaster rolls out at midfield, smoke pours from both slots, and the six mascots take the field. About 154,000 views by halftime.</p>
+      <a class="go" href="https://x.com/PopTartsBowl/status/2138044601847976228">Watch the entrance on X</a>
+    </li>
+    <li class="item video">
+      <div class="meta"><span class="tag">Video</span><span>Pregame</span><span>@OSUAthletics</span></div>
+      <h3>Oklahoma State is “locked in”</h3>
+      <p>A Pop-Tart mascot stands on the field at the Cowboys’ home stadium in Stillwater. OSU also added sprinkles to its helmets for the night.</p>
+      <a class="go" href="https://x.com/OSUAthletics/status/2138045020074623356">Watch on X</a>
+    </li>
+    <li class="item photo">
+      <div class="meta"><span class="tag">Photo</span><span>Kickoff</span><span>@PopTartsBowl</span></div>
+      <h3>“Heads or sprinkles?”</h3>
+      <p>A Pop-Tart joins the captains at midfield for the coin toss, standing between the Clemson and Oklahoma State players.</p>
+      <a class="go" href="https://x.com/PopTartsBowl/status/2138050342570860749">See the coin toss on X</a>
+    </li>
+    <li class="item photo">
+      <div class="meta"><span class="tag">Photo</span><span>6:16 PM</span><span>@PopTartsBowl</span></div>
+      <h3>“We’re just getting warmed up!”</h3>
+      <p>An early-game photo from the bowl’s official account.</p>
+      <a class="go" href="https://x.com/PopTartsBowl/status/2138051507694219671">See the photo on X</a>
+    </li>
+    <li class="item video">
+      <div class="meta"><span class="tag">Video · 0:13</span><span>6:19 PM</span><span>@CFBKings</span></div>
+      <h3>A Pop-Tart leaves on a stretcher</h3>
+      <p>The most shared clip of the first half: staff wheel one of the mascots off the field on a stretcher while another pastry looks on. About 167,000 views in an hour. Nobody has said which flavor it was.</p>
+      <a class="go" href="https://x.com/CFBKings/status/2138052218834301358">Watch the stretcher clip on X</a>
+    </li>
+    <li class="item video">
+      <div class="meta"><span class="tag">Video · 0:26</span><span>6:44 PM</span><span>@PopTartsBowl</span></div>
+      <h3>The 👀 teaser</h3>
+      <p>A wordless clip that follows someone down a stadium hallway. The caption is only the eyes emoji.</p>
+      <a class="go" href="https://x.com/PopTartsBowl/status/2138058485707284871">Watch the teaser on X</a>
+    </li>
+    <li class="item video">
+      <div class="meta"><span class="tag">Video · 0:58</span><span>6:53 PM</span><span>@PopTartsBowl</span></div>
+      <h3>The mascot race</h3>
+      <p>“Never seen a race like this before!” The pastries compete in an on-field race, part of the contest to stay off the menu. The top replies are fans annoyed that ESPN did not show it on the broadcast.</p>
+      <a class="go" href="https://x.com/PopTartsBowl/status/2138060886849781984">Watch the race on X</a>
+    </li>
+    <li class="item photo">
+      <div class="meta"><span class="tag">Photo</span><span>7:14 PM</span><span>@PopTartsBowl</span></div>
+      <h3>“Halfway to golden brown perfection!”</h3>
+      <p>The halftime score graphic: Oklahoma State 24, Clemson 10.</p>
+      <a class="go" href="https://x.com/PopTartsBowl/status/2138066130082132342">See the halftime post on X</a>
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>This year’s lineup</h2>
+  <p class="sub">Three are from the Super Stuffed line. During the game the six compete for a place on top of the toaster. The loser is toasted, and for the first time the other mascots get to eat it too.</p>
+  <ul class="roster">
+    <li class="ss">Super Stuffed Strawberry Blast</li>
+    <li class="ss">Super Stuffed Molten Lava Cake</li>
+    <li class="ss">Super Stuffed Cinnamon Caramel</li>
+    <li>Frosted Brown Sugar Cinnamon</li>
+    <li>Frosted Hot Fudge Sundae</li>
+    <li>Frosted Chocolate Chip Cookie Dough</li>
+  </ul>
+  <ul class="list">
+    <li class="item video">
+      <div class="meta"><span class="tag">Video</span><span>YouTube</span></div>
+      <h3>Meet the 2026 Pop-Tarts Bowl mascots</h3>
+      <p>The official introduction to the lineup and the eat-each-other twist.</p>
+      <a class="go" href="https://www.youtube.com/watch?v=SypIuqx_osw">Watch on YouTube</a>
+    </li>
+    <li class="item photo">
+      <div class="meta"><span class="tag">Post</span><span>Dec 7</span><span>@PopTartsBowl</span></div>
+      <h3>The full lineup announcement</h3>
+      <a class="go" href="https://x.com/PopTartsBowl/status/2129950809576395076">See the announcement on X</a>
+    </li>
+    <li class="item photo">
+      <div class="meta"><span class="tag">Post</span><span>Nov 18</span><span>@PopTartsBowl</span></div>
+      <h3>Super Stuffed Strawberry Blast is coming, “everyone BEWARE”</h3>
+      <p>The first reveal. The brand later suspended this mascot from its own social accounts as a bit.</p>
+      <a class="go" href="https://x.com/PopTartsBowl/status/2123054171679277317">See the reveal on X</a>
+    </li>
+    <li class="item photo">
+      <div class="meta"><span class="tag">Post</span><span>Dec 2</span><span>@PopTartsBowl</span></div>
+      <h3>“Wrapped is nice, but unwrapped is better.”</h3>
+      <a class="go" href="https://x.com/PopTartsBowl/status/2128140918465208500">See the post on X</a>
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>Bowl week build-up</h2>
+  <ul class="list">
+    <li class="item video">
+      <div class="meta"><span class="tag">Video</span><span>Dec 27</span><span>@PopTartsBowl</span></div>
+      <h3>Riding a roller coaster behind Dabo Swinney</h3>
+      <p>A point-of-view clip from the seat behind Clemson’s head coach at the theme park.</p>
+      <a class="go" href="https://x.com/PopTartsBowl/status/2137293521451098400">Watch on X</a>
+    </li>
+    <li class="item photo">
+      <div class="meta"><span class="tag">Post</span><span>Dec 28</span><span>@PopTartsBowl</span></div>
+      <h3>“Third Time’s The Charred”</h3>
+      <a class="go" href="https://x.com/PopTartsBowl/status/2137679260097851660">See the post on X</a>
+    </li>
+    <li class="item photo">
+      <div class="meta"><span class="tag">Post</span><span>Dec 28</span><span>@PopTartsBowl</span></div>
+      <h3>The first official bowl week toast</h3>
+      <a class="go" href="https://x.com/PopTartsBowl/status/2137552571527033171">See the post on X</a>
+    </li>
+    <li class="item photo">
+      <div class="meta"><span class="tag">Photo</span><span>Dec 28</span><span>Ev Hand</span></div>
+      <h3>The MVP trophy “goes UNGODLY hard”</h3>
+      <p>The new golden MVP trophy. Like the team trophy, it has a working toaster built in.</p>
+      <a class="go" href="https://x.com/Evan_Hand/status/2137698994604359816">See the trophy on X</a>
+    </li>
+    <li class="item photo">
+      <div class="meta"><span class="tag">Photos</span><span>Dec 28</span><span>Jackson Castellano</span></div>
+      <h3>The concession menu: sundaes, chicken bowls and deep-fried Pop-Tarts</h3>
+      <p>A reporter samples the stadium menu, including a s’mores Pop-Tarts sundae and a strawberry Pop-Tarts Bites and chicken bowl.</p>
+      <a class="go" href="https://x.com/jaxacastellano/status/2137605871534260604">See the food on X</a>
+      <a class="go" href="https://www.thebiglead.com/pop-tarts-bowl-food-menu-viral-insane-offerings/">Read the menu rundown at The Big Lead</a>
+    </li>
+    <li class="item photo">
+      <div class="meta"><span class="tag">Photo</span><span>Dec 29</span><span>John Holcomb</span></div>
+      <h3>Two OSU students call the game in costume</h3>
+      <p>Student broadcasters Mason and Tye, dressed for the occasion.</p>
+      <a class="go" href="https://x.com/holcombOKBLITZ/status/2138014743323365556">See the outfits on X</a>
+    </li>
+    <li class="item video">
+      <div class="meta"><span class="tag">Videos</span><span>December</span><span>Instagram</span></div>
+      <h3>Mascot get-ready-with-me, a parody ad and the Snackrifice Kit</h3>
+      <p>Three brand posts from the run-up. The kit is a replica toaster with all six flavors.</p>
+      <a class="go" href="https://www.instagram.com/p/DgFzf_6NzvX/">Mascot get-ready-with-me</a>
+      <a class="go" href="https://www.instagram.com/p/DgnkBvsNB3y/">“You Can See Everything” parody</a>
+      <a class="go" href="https://www.instagram.com/p/DgsSxObxPZS/">Snackrifice Kit</a>
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>Keep watching</h2>
+  <ul class="list">
+    <li class="item">
+      <div class="meta"><span class="tag">Live</span></div>
+      <h3>Where new clips are landing</h3>
+      <a class="go" href="https://x.com/PopTartsBowl">@PopTartsBowl on X</a>
+      <a class="go" href="https://www.instagram.com/poptartsus/">@PopTartsUS on Instagram, with the sideline mascot feed</a>
+      <a class="go" href="https://www.espn.com/college-football/game/_/gameId/401874425">ESPN game page with score and highlight clips</a>
+    </li>
+    <li class="item">
+      <div class="meta"><span class="tag">Read</span></div>
+      <h3>Write-ups with photo galleries</h3>
+      <a class="go" href="https://bleedingcool.com/tv/2026-pop-tarts-bowl-our-edible-mascots-waste-little-time-fighting/">Bleeding Cool: field photos of the mascots from tonight</a>
+      <a class="go" href="https://www.newson6.com/live/oklahoma-state-vs-clemson-live-score-highlights-and-pop-tarts-bowl-updates">News On 6 live blog</a>
+      <a class="go" href="https://sports.yahoo.com/college-football/articles/pop-tarts-bowl-traditions-explained-185724628.html">Greenville News: the traditions explained</a>
+      <a class="go" href="https://finance.yahoo.com/news/brace-yourself-mascot-cannibalism-pop-162613238.html">Marketing Brew: how the mascot twist came about</a>
+      <a class="go" href="https://www.espn.com/college-football/story/_/id/50716562/pop-tarts-bowl-mascot-flavors-snackrifice">ESPN: the flavors and the Snackrifice</a>
+    </li>
+  </ul>
+</section>
+
+<footer>
+  <p>Photos and videos belong to the people who posted them, so each one is embedded from its original post.</p>
+  <p>Not included: Reddit threads, which could not be searched for this page, and anything after halftime.</p>
+  <div class="sprinkles" aria-hidden="true"></div>
+</footer>
+
+</div>
+
+<script>
+// Turns each X, YouTube and Instagram link into an inline player. The plain link stays as a fallback.
+(function(){
+  var needX=false, needIG=false;
+  document.querySelectorAll('.item a.go').forEach(function(a){
+    var u=a.href, box=document.createElement('div'); box.className='embed';
+    var yt=u.match(/youtube\.com\/watch\?v=([\w-]+)/);
+    if(/x\.com\/[^/]+\/status\/\d+/.test(u)){
+      var q=document.createElement('blockquote'); q.className='twitter-tweet'; q.setAttribute('data-dnt','true');
+      q.setAttribute('data-theme', matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+      var l=document.createElement('a'); l.href=u.replace('https://x.com/','https://twitter.com/'); q.appendChild(l);
+      box.appendChild(q); needX=true;
+    } else if(yt){
+      var f=document.createElement('iframe'); f.className='yt'; f.loading='lazy'; f.allowFullscreen=true;
+      f.title=a.closest('.item').querySelector('h3').textContent;
+      f.allow='accelerometer; encrypted-media; picture-in-picture; web-share';
+      f.src='https://www.youtube-nocookie.com/embed/'+yt[1]; box.appendChild(f);
+    } else if(/instagram\.com\/p\//.test(u)){
+      var b=document.createElement('blockquote'); b.className='instagram-media';
+      b.setAttribute('data-instgrm-permalink',u); b.setAttribute('data-instgrm-version','14');
+      box.appendChild(b); needIG=true;
+    } else return;
+    a.insertAdjacentElement('afterend',box);
+  });
+  function load(s){var e=document.createElement('script');e.async=true;e.src=s;document.body.appendChild(e);}
+  if(needX) load('https://platform.twitter.com/widgets.js');
+  if(needIG) load('https://www.instagram.com/embed.js');
+})();
+</script>
+</body>
+</html>
